@@ -1,1 +1,1 @@
-Welcome to the SimilarityMeasures wiki!
+This repo is a C# implementation of the [SimilarityMeasure R Library written by Kevin Toohey](https://cran.r-project.org/web/packages/SimilarityMeasures/index.html)
