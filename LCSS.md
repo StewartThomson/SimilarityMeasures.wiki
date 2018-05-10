@@ -22,3 +22,4 @@ path1 = Matrix.Build.DenseOfColumns(arr1);
 double[,] arr2 = {{0,1,2,3},{4,5,6,7}};
 path2 = Matrix.Build.DenseOfColumns(arr2);
 Vector<double> lcss = LCSS(path1, path2, 2, 2, 0.5);
+```
