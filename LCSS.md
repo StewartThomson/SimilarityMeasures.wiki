@@ -2,6 +2,8 @@
 
 Calculates the longest common subsequence for two given trajectories
 
+Returns the current best LCSS value and the translations that created this as a vector
+
 #### Parameters
 > [Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory1 | The first trajectory
 
