@@ -2,12 +2,12 @@
 
 Calculates the translation vector for trajectory2 using the average of the two trajectories
 
-## Parameters
+#### Parameters
 > [Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory1 The first trajectory
 
 > [Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory2 The second trajectory
 
-## Example
+#### Example
 ```C#
 double[,] arr1 = {{0,1,2,3},{0,1,2,3}};
 path1 = Matrix.Build.DenseOfColumns(arr1);
