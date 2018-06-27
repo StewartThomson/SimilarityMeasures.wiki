@@ -1,4 +1,4 @@
-### double LCSSRatio([Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory1, [Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory2, int pointSpacing = -1, int pointDistance = 20, double errorMargin = 2)
+### double LCSSRatio([Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory1, [Matrix\<double\>](https://numerics.mathdotnet.com/api/MathNet.Numerics.LinearAlgebra/Matrix%601.htm) trajectory2, int pointSpacing = -1, double pointDistance = 20, double errorMargin = 2)
 
 Calculates the ratio of the longest common subsequence to the shortest trajectory
 
